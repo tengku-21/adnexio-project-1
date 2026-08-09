@@ -1,8 +1,6 @@
 # adnexio-project-1
 Project/assignments for adnexio online classes
 
-## Portfolio
-
 This is a simple profile page for week 1 task.
 
 ## How To Setup
